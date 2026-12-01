@@ -39,4 +39,4 @@ Por fim, é exibido um cupom fiscal formatado com os produtos cadastrados, suas 
 2. Clone este repositório:
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+git clone https://github.com/DevGuiferraz/MiniPDV.git
